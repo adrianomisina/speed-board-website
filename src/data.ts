@@ -25,6 +25,7 @@ export interface Board {
   description: string
   image: string
   backImage?: string
+  imageAspectRatio?: string
   imageStyle?: React.CSSProperties
   dimensions: BoardDimensions
 }
@@ -35,10 +36,6 @@ import carbonBackImg from './assets/images/speed_carbon_fundo.png'
 //Speed Sunset Fade
 import sunsetImg from './assets/images/speed_sunset_frente.png'
 import sunsetBackImg from './assets/images/speed_sunset_fundo.png'
-
-//Speed Wood Longboard
-import woodImg from './assets/images/speed_wood_frente.png'
-import woodBackImg from './assets/images/speed_wood_fundo.png'
 
 //Speed Carbon Longboard
 import SpeedCarbonLongboardImg from './assets/images/speed_carbon_longboard_frente.png'
@@ -106,9 +103,21 @@ import SpeedTankFunboardBackImg from './assets/images/speed_thank_funboard_fundo
 import SpeedMiniTankYellowFunboardImg from './assets/images/speed_mini_tank_yellow_fun_frente.png'
 import SpeedMiniTankYellowFunboardBackImg from './assets/images/speed_mini_tank_yellow_fun_fundo.png'
 
-//speed Mini Tank Sunburst Funboard
+//Speed Mini Tank Sunburst Funboard
 import SpeedMiniTankSunburstFunboardImg from './assets/images/speed_mini_tank_sunburst_frente.png'
 import SpeedMiniTankSunburstFunboardBackImg from './assets/images/speed_mini_tank_sunburst_fundo.png'
+
+//Speed Turbo
+import SpeedTurboImg from './assets/images/speed_turbo_frente.png'
+import SpeedTurboBackImg from './assets/images/speed_turbo_fundo.png'
+
+//Speed Solemar Longboard
+import SpeedSolemarLongboardImg from './assets/images/speed_solemar_longboard_frente.png'
+import SpeedSolemarLongboardBackImg from './assets/images/speed_solemar_longboard_fundo.png'
+
+//Speed Solemar Performance
+import SpeedSolemarPerformanceImg from './assets/images/speed_solemar_performance_frente.png'
+import SpeedSolemarPerformanceBackImg from './assets/images/speed_solemar_performance_fundo.png'
 
 export const boardsData: Board[] = [
   {
@@ -149,42 +158,25 @@ export const boardsData: Board[] = [
   },
   {
     id: 'spd-003',
-    name: 'Speed Wood Longboard',
-    type: 'Longboard',
-    category: 'Longboards',
-    finConfigurations: ['Triquilha'],
-    suitableExperience: ['Iniciante', 'Intermediário', 'Avançado'],
-    description:
-      'Clássica prancha estilo longboard com textura central de madeira e bordas brancas. Ideal para remadas longas e surf relaxado.',
-    image: woodImg,
-    backImage: woodBackImg,
-    dimensions: {
-      length: '9\'6" a 11\'0"',
-      width: '30" a 32"',
-      thickness: '4" a 4 1/2"',
-      volume: '50L a 82L'
-    }
-  },
-  {
-    id: 'spd-004',
     name: 'Speed Carbon Longboard',
     type: 'Longboard',
     category: 'Longboards',
     finConfigurations: ['Triquilha'],
     suitableExperience: ['Iniciante', 'Intermediário', 'Avançado'],
     description:
-      'Speed Carbon Longboard com design minimalista em preto sólido de fibra de carbono. Leveza e velocidade extrema para longboards.',
+      'Longboard progressivo ideal para quem gosta de manobrar e fazer pouco bico excelente para todos os tipos de mar com um rock baixo ela tem muita velocidade e muita rapidez na troca de borda',
     image: SpeedCarbonLongboardImg,
     backImage: SpeedCarbonLongboardBackImg,
+    imageAspectRatio: '738 / 1600',
     dimensions: {
-      length: '9\'6" a 11\'0"',
-      width: '30" a 32"',
+      length: '9\'0" a 9\'6"',
+      width: '20" a 22 1/2"',
       thickness: '4" a 4 1/2"',
       volume: '50L a 82L'
     }
   },
   {
-    id: 'spd-005',
+    id: 'spd-004',
     name: 'Speed Write Performance',
     type: 'Evolution, Shortboard',
     category: 'Evolution',
@@ -202,7 +194,7 @@ export const boardsData: Board[] = [
     }
   },
   {
-    id: 'spd-006',
+    id: 'spd-005',
     name: 'Speed Performance Blue',
     type: 'Shortboard',
     category: 'Shortboard - Performance',
@@ -220,7 +212,7 @@ export const boardsData: Board[] = [
     }
   },
   {
-    id: 'spd-007',
+    id: 'spd-006',
     name: 'Speed Yellow Fish',
     type: 'Fish / Hybrid',
     category: 'Fish',
@@ -238,7 +230,7 @@ export const boardsData: Board[] = [
     }
   },
   {
-    id: 'spd-008',
+    id: 'spd-007',
     name: 'Speed Write Fish',
     type: 'Shortboard',
     category: 'Fish',
@@ -256,7 +248,7 @@ export const boardsData: Board[] = [
     }
   },
   {
-    id: 'spd-009',
+    id: 'spd-008',
     name: 'Speed EVH Eruption',
     type: 'Shortboard',
     category: 'Shortboard - Performance',
@@ -274,7 +266,7 @@ export const boardsData: Board[] = [
     }
   },
   {
-    id: 'spd-010',
+    id: 'spd-009',
     name: 'Speed Raibow Gradient',
     type: 'Shortboard',
     category: 'Shortboard - Performance',
@@ -292,7 +284,7 @@ export const boardsData: Board[] = [
     }
   },
   {
-    id: 'spd-011',
+    id: 'spd-010',
     name: 'Speed Pink Swallow',
     type: 'Shortboard / Swallow Tail',
     category: 'Fish',
@@ -310,7 +302,7 @@ export const boardsData: Board[] = [
     }
   },
   {
-    id: 'spd-012',
+    id: 'spd-011',
     name: 'Speed Pink and Blue Gradient',
     type: 'Evolution, Shortboard',
     category: 'Evolution',
@@ -327,7 +319,7 @@ export const boardsData: Board[] = [
     }
   },
   {
-    id: 'spd-013',
+    id: 'spd-012',
     name: 'Speed Write Blue Border',
     type: 'Shortboard',
     category: 'Shortboard - Performance',
@@ -345,7 +337,7 @@ export const boardsData: Board[] = [
     }
   },
   {
-    id: 'spd-014',
+    id: 'spd-013',
     name: 'Speed Flash Fish',
     type: 'Fish / Hybrid',
     category: 'Fish',
@@ -363,7 +355,7 @@ export const boardsData: Board[] = [
     }
   },
   {
-    id: 'spd-015',
+    id: 'spd-014',
     name: 'Speed Fish White Black Half Carbon',
     type: 'Fish / Hybrid',
     category: 'Fish',
@@ -381,7 +373,7 @@ export const boardsData: Board[] = [
     }
   },
   {
-    id: 'spd-016',
+    id: 'spd-015',
     name: 'Speed Yellow Blue Fish',
     type: 'Fish / Hybrid',
     category: 'Fish',
@@ -399,7 +391,7 @@ export const boardsData: Board[] = [
     }
   },
   {
-    id: 'spd-017',
+    id: 'spd-016',
     name: 'Speed Storm Gradient',
     type: 'Shortboard',
     category: 'Shortboard - Performance',
@@ -417,7 +409,7 @@ export const boardsData: Board[] = [
     }
   },
   {
-    id: 'spd-018',
+    id: 'spd-017',
     name: 'Speed Tank Funboard',
     type: 'Funboard',
     category: 'Funboards',
@@ -435,7 +427,7 @@ export const boardsData: Board[] = [
     }
   },
   {
-    id: 'spd-019',
+    id: 'spd-018',
     name: 'Speed Mini Tank Yellow Funboard',
     type: 'Funboard',
     category: 'Funboards',
@@ -453,7 +445,7 @@ export const boardsData: Board[] = [
     }
   },
   {
-    id: 'spd-020',
+    id: 'spd-019',
     name: 'Speed Mini Tank Sunburst Funboard',
     type: 'Funboard',
     category: 'Funboards',
@@ -468,6 +460,66 @@ export const boardsData: Board[] = [
       width: '21" a 22"',
       thickness: '2 5/8" a 3"',
       volume: '42L a 50L'
+    }
+  },
+
+  {
+    id: 'spd-020',
+    name: 'Speed Turbo',
+    type: 'Shortboard',
+    category: 'Shortboard - Performance',
+    finConfigurations: ['Triquilha'],
+    suitableExperience: ['Intermediário', 'Avançado'],
+    description:
+      'A turbo é uma prancha veloz com curvas mais arredondada um bico pouco mais largo para facilitar a remada e um hacker médio para dar muita velocidade e uma boa troca de borda ideal para pessoas que querem um pouco mais conforto na remada e deixando uma rabeta performance.',
+    image: SpeedTurboImg,
+    backImage: SpeedTurboBackImg,
+    imageAspectRatio: '1154 / 2500',
+    dimensions: {
+      length: '5\'5" a 6\'8"',
+      width: '18" a 22"',
+      thickness: '2 1/4" a 2 5/8"',
+      volume: '22L a 45L'
+    }
+  },
+
+  {
+    id: 'spd-021',
+    name: 'Speed Solemar Longboard',
+    type: 'Longboard',
+    category: 'Longboards',
+    finConfigurations: ['Triquilha'],
+    suitableExperience: ['Iniciante', 'Intermediário', 'Avançado'],
+    description:
+      'Longboard clássico com design elegante. Ideal para surfistas de todos os níveis que buscam estilo e desempenho.',
+    image: SpeedSolemarLongboardImg,
+    backImage: SpeedSolemarLongboardBackImg,
+    imageAspectRatio: '738 / 1600',
+    dimensions: {
+      length: '9\'0" a 9\'6"',
+      width: '20" a 22 1/2"',
+      thickness: '4" a 4 1/2"',
+      volume: '50L a 82L'
+    }
+  },
+
+  {
+    id: 'spd-022',
+    name: 'Speed Solemar Performance',
+    type: 'Shortboard',
+    category: 'Shortboard - Performance',
+    finConfigurations: ['Triquilha'],
+    suitableExperience: ['Intermediário', 'Avançado'],
+    description:
+      'Prancha de performance com design elegante. Ideal para surfistas que buscam estilo e desempenho.',
+    image: SpeedSolemarPerformanceImg,
+    backImage: SpeedSolemarPerformanceBackImg,
+    imageAspectRatio: '738 / 1600',
+    dimensions: {
+      length: '5\'8" a 6\'2"',
+      width: '18 3/4" a 19 1/2"',
+      thickness: '2 1/4" a 2 5/8"',
+      volume: '26L a 31L'
     }
   }
 ]

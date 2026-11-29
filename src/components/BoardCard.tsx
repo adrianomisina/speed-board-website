@@ -31,6 +31,7 @@ export function BoardCard({ board, index = 0 }: BoardCardProps) {
       >
         <div
           className="relative aspect-9/16 w-full overflow-hidden bg-white cursor-pointer"
+          style={board.imageAspectRatio ? { aspectRatio: board.imageAspectRatio } : undefined}
           onClick={() => setIsModalOpen(true)}
         >
           {/* Pedestal background effect */}
